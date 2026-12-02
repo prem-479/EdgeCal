@@ -1,0 +1,59 @@
+# IMPORTANT: This is a template, not a ready-to-move robot configuration.
+# Fill in each raw-count range and physical joint-angle range after checking
+# your own arm. Keep the sweep limits conservative and inside hard stops.
+# Do not copy example values from another SO-100 because assembly, motor IDs,
+# homing and link geometry can differ.
+port: "/dev/ttyACM0"   # Change to the port reported by your system
+settle_time_s: 0.35
+sweep_step_deg: 6.0
+cycles: 6
+
+motors:
+  J1:
+    id: 1
+    raw_min: null
+    raw_max: null
+    joint_min_deg: null
+    joint_max_deg: null
+    sweep_min_deg: null
+    sweep_max_deg: null
+  J2:
+    id: 2
+    raw_min: null
+    raw_max: null
+    joint_min_deg: null
+    joint_max_deg: null
+    sweep_min_deg: null
+    sweep_max_deg: null
+  J3:
+    id: 3
+    raw_min: null
+    raw_max: null
+    joint_min_deg: null
+    joint_max_deg: null
+    sweep_min_deg: null
+    sweep_max_deg: null
+  J4:
+    id: 4
+    raw_min: null
+    raw_max: null
+    joint_min_deg: null
+    joint_max_deg: null
+    sweep_min_deg: null
+    sweep_max_deg: null
+  J5:
+    id: 5
+    raw_min: null
+    raw_max: null
+    joint_min_deg: null
+    joint_max_deg: null
+    sweep_min_deg: null
+    sweep_max_deg: null
+  J6:
+    id: 6
+    raw_min: null
+    raw_max: null
+    joint_min_deg: null
+    joint_max_deg: null
+    sweep_min_deg: null
+    sweep_max_deg: null

@@ -1,0 +1,5 @@
+EdgeCal project package.
+
+All files in data/demo/ and outputs/demo/ are synthetic demonstration data and
+results. They are not physical SO-100 measurements. Hardware instructions
+require the user to establish and enter safe limits for their own robot.

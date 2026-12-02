@@ -1,0 +1,14 @@
+project:
+  name: EdgeCal
+  simulated: true
+  random_seed: 20261202
+  measurement_noise_std_deg: 0.28
+
+experiment:
+  joint_count: 6
+  setpoint_min_deg: 30.0
+  setpoint_max_deg: 150.0
+  setpoint_count: 21
+  cycles: 6
+  training_cycles: 4
+  validation_cycles: 2
